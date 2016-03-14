@@ -1,3 +1,7 @@
+Do **not** follow the Angularity [installation instructions](http://angularity.github.io/start/installation/).
+
+Where you see Node `4.4.0` mentioned below you may substitute the latest Node `4.x.x` version.
+
 ## Node
 
 Continue to use a Node **version manager** such as [nvm](https://github.com/creationix/nvm) for Mac, or [nvm-windows](https://github.com/coreybutler/nvm-windows) for Windows.
