@@ -1,13 +1,15 @@
 
 Getting started
  * [installation](installation)
- * [conventions](conventions) RON
+ * [conventions](conventions)
  * [project setup](project-setup)
  * [usage](usage)
- * [troubleshooting](troubleshooting) RON
 
 How it works
  * [configuration](configuration)
  * [options reference](options)
- * [extensibility](extensibility) TODO
- * [how do I...?](how-do-i) TODO
+ * [extensibility](extensibility)
+  
+[how do I...?](how-do-i)
+
+[troubleshooting](troubleshooting)
