@@ -6,5 +6,5 @@
  * [usage](usage)
 
 * Customisation
- * [configuration](configuration)
+ * [configuration](configuration) and the [options reference](options)
  * [extensibility](extensibility)
