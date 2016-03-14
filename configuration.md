@@ -1,3 +1,5 @@
+// TODO explain basic configuration
+
 ```javascript
 /* global process:true */
 

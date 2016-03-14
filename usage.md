@@ -1,3 +1,5 @@
+## Scripts
+
 Run the `scripts` that are defined in your `package.json` by using `npm run ...`.
 
 For example:
@@ -8,7 +10,9 @@ For example:
 
 * run release build using `npm run release`
 
-Please refer to [project setup (package.json)](https://github.com//angularity/webpack-angularity-solution/wiki/project-setup#packagejson) and [npm scripts](https://docs.npmjs.com/misc/scripts).
+These scripts should have been created during [project setup (package.json)](https://github.com//angularity/webpack-angularity-solution/wiki/project-setup#packagejson).
+
+Refer to [npm scripts](https://docs.npmjs.com/misc/scripts) for more information on this feature.
 
 ## Bower
 
@@ -26,8 +30,10 @@ If a package does not export anything, or requires some global, then it may be [
 
 Since the **Angular** package does not export anything it would normally require the `export-loader?angular` statement to be used. However this is already taken care of in the common configuration and you do not need to take further action.
 
-## Tests
+## Unit Tests
 
 Running in `test` mode will cause `test.js` file to generated in the `/app` directory. It will be composed of Bower `devDependencies` along with all `*.spec.js` files found in your project.
 
 If it is present it will not be overwritten so you will need to manually add any new `*.spec.js` files that you create thereafter.
+
+A `/app-test` directory will be created with a built test project. **Karma** should be configured to load `vendor.js` and `test.js` files in that order. For more information refer to [karma-angularity-solution](https://www.npmjs.com/package/karma-angularity-solution).

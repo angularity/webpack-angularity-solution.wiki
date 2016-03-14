@@ -1,5 +1,5 @@
 
-#### General settings
+## General settings
 
 ```javascript
 port      : 55555,       // port to serve during watch
@@ -19,11 +19,11 @@ stats     : {            // console output
   errors      : true,
   errorDetails: true,
   warnings    : true,
-  publicPath  : true          
+  publicPath  : true
 }
 ```
 
-#### Full customisation
+## Full customisation
 
 These additional settings may be used to deviate from Angularity's optinionated project structure.
 
@@ -35,9 +35,9 @@ releaseDir: './app-release',   // output of the release build
 testGlob  : '**/*.spec.js'     // identify your test files
 ```
 
-#### Environment variables
+## Environment variables
 
-All options may be parsed from uppercase environment variables.
+All options may be parsed from uppercase keys. This allows you to pass in environment variables without any additional parsing.
 
 Use an underscrore to delimit camel-case, meaning `buildDir` is written as environment variable `BUILD_DIR`.
 
