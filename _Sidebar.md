@@ -1,15 +1,16 @@
 
-Getting started
+* [conventions](conventions)
+
+* Getting started
  * [installation](installation)
- * [conventions](conventions)
  * [project setup](project-setup)
  * [usage](usage)
 
-How it works
+* How it works
  * [configuration](configuration)
  * [options reference](options)
  * [extensibility](extensibility)
   
-[how do I...?](how-do-i)
+* [how do I...?](how-do-i)
 
-[troubleshooting](troubleshooting)
+* [troubleshooting](troubleshooting)
