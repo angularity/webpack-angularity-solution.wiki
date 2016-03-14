@@ -1,6 +1,7 @@
 
 * Getting started
  * [installation](installation)
+ * [conventions](conventions)
  * [project setup](project-setup)
  * [usage](usage)
 
