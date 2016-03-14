@@ -1,19 +1,21 @@
-Please read in full. Failure to configure any one of the following may leave you with a broken project.
+> Please read in full. Failure to configure any one of the following may leave you with a broken project.
 
-You may delete the redundant files:
+For new projects, refer to [conventions](conventions) and ensure you understand how **compositions** are defined:
+
+* create an `/app` directory
+
+For existing projects, you may delete the redundant files:
 * `angularity.json`
 
-Ensure you add or amend the following files:
+Ensure you add or amend the following files as detailed below:
 
-* For each **app** in your `/app` directory
+* For each composition in your `/app` directory
  * `index.html`
 
 * In your project root
  * `package.json`
  * `webpack.config.js`
  * `.babelrc`
-
-Details are given below.
 
 ## index.html
 
@@ -36,7 +38,7 @@ The injection tags have changed slightly. Your file should look like this.
 </head>
 ```
 
-The changes may be sumarised as:
+For existing compositions, the changes may be sumarised as:
 
 * Remove `bower:css`
 * Remove `bower:js`

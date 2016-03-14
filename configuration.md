@@ -1,24 +1,40 @@
-// TODO explain basic configuration
+A pro-forma configuration was provided in the [project setup](project-setup). We will now discuss its general form.
 
 ```javascript
-/* global process:true */
-
 var angularity = require('webpack-angularity-solution');
 
-const PORT    = 55555,
-      GLOBALS = {
-        $              : 'jquery',
-        jQuery         : 'jquery',
-        'window.jQuery': 'jquery'
-      };
-
-module.exports = angularity({globals: GLOBALS, port: PORT}, process.env)
-  .include(process.env.MODE) // app|test|release
-  .otherwise('app_test')	 // run app+test if MODE is unspecified
+module.exports = angularity(...options|factoryFn)
+  .include([modes])
+  .otherwise([defaultModes])
   .resolve();
 ```
 
-Some explanation:
+## Concept
+
+The `webpack-angularity-solution` is based on [webpack-multi-configurator](https://www.npmjs.com/package/webpack-multi-configurator). As such it has a number of defined builds that we will call **modes**.
+
+The available modes include:
+* `app`
+  
+  Builds compositions into `/app-build` directory.
+  
+* `release`
+
+  Builds compositions into `/app-release` directory.
+  Externalised chunk manifiest and embeds into `index.html`.
+  
+* `test`
+
+  Generates a `/app/test.js` test suite composed of all `.spec.js` files.
+  Builds test suite into `/app-test` directory.
+  
+  
+
+
+## TODO
+
+
+
 
 * **Option `globals`**
 
