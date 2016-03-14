@@ -88,7 +88,7 @@ Some explanation:
 
 Create a Webpack configuration file that delegates to the `webpack-angularity-solution` package.
 
-The following is pro-forma and for many projects. Refer to [configuration](./configuration) for an in depth discussion.
+The following is pro-forma and for many projects.
 
 ```javascript
 /* global process:true */
@@ -108,7 +108,9 @@ module.exports = angularity({globals: GLOBALS, port: PORT}, process.env)
   .resolve();
 ```
 
-You should consider some important customisations.
+Refer to [configuration](configuration) and the [options reference](options) for more detail.
+
+At minimum you will need the following customisations on **every project**.
 
 * **Option `globals`**
 

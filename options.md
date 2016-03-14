@@ -1,4 +1,4 @@
-## General settings
+## General
 
 ```javascript
 port      : 55555,           // port to serve during watch
@@ -23,9 +23,19 @@ stats     : {                // console output
 }
 ```
 
-In detail:
+### `port`
 
-* **`names`**
+The port from which a [browser-sync](https://www.npmjs.com/package/browser-sync) server will run.
+
+Should be customised to a differnt value for **every project**.
+
+### `unminified`
+
+Compilation of compositions is minified by default. However the quality of the source-maps should ensure you rarely notice.
+
+Set this option to `true` to inhibit minification.
+
+### `names`
 
   The format of the `names` option may be an `Array` of strings, or a single comma separated `string`.
   
@@ -41,7 +51,34 @@ In detail:
   * `"*"` will include all compositions in both **app** and **release** modes,
   * `"app*"` will include all compositions in **app** mode and nothing in **release** mode,
 
-## Full customisation
+### `publicPath`
+
+Where `release` mode is used, this option will sets the Webpack [output.publicPath](https://github.com/webpack/docs/wiki/configuration#outputpublicpath).
+
+This will result in all assets being referenced with an absolute path.
+
+### `globals`
+
+Note that there are **no globals** in applications bundled by Webpack. You will need to provide a map of package keyed by global.
+
+For example, for jQuery use all of the following:
+```javascript
+globals: {
+  $              : 'jquery',
+  jQuery         : 'jquery',
+  'window.jQuery': 'jquery'
+}
+```
+
+Better practice may be to solve the problem at its source using module [Shimming](usage#shimming).
+
+### `stats`
+
+Customise the console output from the compiler.
+
+Refer to the webpack [stats options](https://github.com/webpack/docs/wiki/node.js-api#statstojsonoptions) reference.
+
+## Convention breaking
 
 These additional settings may be used to deviate from Angularity's optinionated project structure.
 
@@ -55,11 +92,11 @@ testGlob  : '**/*.spec.js'     // identify your test files
 
 ## Environment variables
 
-All options may be parsed from uppercase keys and string values. This allows you to pass in environment variables without any additional parsing.
+All options may be parsed from **uppercase keys** and **string values**. This allows you to pass in environment variables without any additional parsing.
 
-Use an underscrore to delimit camel-case, meaning `buildDir` is written as environment variable `BUILD_DIR`.
+* Use an underscrore to delimit camel-case, meaning `buildDir` is written as environment variable `BUILD_DIR`.
 
-Use a double underscore to delimit a nested field, meaning `stats.warnings` is written as environment variable `STATS__WARNINGS`.
+* Use a double underscore to delimit a nested field, meaning `stats.warnings` is written as environment variable `STATS__WARNINGS`.
 
 For example, to **suppress warnings** during the build:
 
@@ -70,3 +107,9 @@ For example, to **suppress warnings** during the build:
   }
 }
 ```
+
+The [cross-env](https://www.npmjs.com/package/cross-env) utility is bundled with the package so is available within [npm scripts](https://docs.npmjs.com/misc/scripts).
+
+It allows environment variables to be set for a given execution, without writing them permanently at the operating system level.
+
+It supports single or double quotes to surround variables with special characters.

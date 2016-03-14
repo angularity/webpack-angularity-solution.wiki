@@ -13,7 +13,7 @@ module.exports = angularity(...options|factoryFn)
 
 When `webpack-angularity-solution` is invoked you have the oportunity to:
 
-* set options by any number of `object` hashes
+* set options by **any number** of `object` hashes
 
   Refer to the [options reference](options) for a full list of options.
 
@@ -21,7 +21,9 @@ When `webpack-angularity-solution` is invoked you have the oportunity to:
 
   This feature is powerfuly but rarely used. It is discussed in [extensibility](extensibility).
 
-Particularly important to consider are the following options:
+These arguments may be made in any order.
+
+At minimum you will need the following customisations on **every project**.
 
 * **`port`**
 
@@ -124,11 +126,11 @@ Putting it all together we can run modes `app` and `test` where `process.env.MOD
 
 ### Exclude
 
-Less important but worth noting is the **`exclude()`** method.
+Worth mentioning but less often used is the **`exclude()`** method.
 
-Its signature is similar to `include()` and `otherwise()`. It is the dual of `include()` in that it will remove elements that have been included.
+It is the dual of `include()` in that while its signature is same, it will remove elements that have been included.
 
-For example, to always remove mode `test`, even if specified in `process.env.MODE`:
+For example, to exclude mode `test` even if specified in `process.env.MODE`:
 
 ```javascript
 /* global process:true */
