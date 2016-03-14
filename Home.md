@@ -1,1 +1,9 @@
-Welcome to the webpack-angularity-solution wiki!
+
+* Getting started
+ * [installation](installation)
+ * [project setup](project-setup)
+ * [usage](usage)
+
+* Customisation
+ * [configuration](configuration)
+ * [extensibility](extensibility)

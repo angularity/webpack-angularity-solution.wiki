@@ -44,7 +44,9 @@ The changes may be sumarised as:
 
 ## package.json
 
-Use the following dev-dependencies and scripts in your project.
+Usage is typically per [npm scripts](https://docs.npmjs.com/misc/scripts).
+
+We suggest the following scripts for most projects.
 
 ```json
 {
@@ -58,7 +60,7 @@ Use the following dev-dependencies and scripts in your project.
 }
 ```
 
-Based on installation instructions you should also have dependencies similar to the following:
+Based on installation instructions you should also have dependencies similar to the following.
 
 ```json
 {
@@ -82,7 +84,9 @@ Some explanation:
 
 ## webpack.config.js
 
-Create a Webpack configuration file that delegates to the `webpack-angularity-solution` package. Use options taken from the same environment variables used in your `package.json` scripts.
+Create a Webpack configuration file that delegates to the `webpack-angularity-solution` package.
+
+The following is pro-forma and for many projects. Refer to [configuration](./configuration) for an in depth discussion.
 
 ```javascript
 /* global process:true */
@@ -102,7 +106,7 @@ module.exports = angularity({globals: GLOBALS, port: PORT}, process.env)
   .resolve();
 ```
 
-Some explanation:
+You should consider some important customisations.
 
 * **Option `globals`**
 
@@ -110,23 +114,11 @@ Some explanation:
 
 	Add additional globals as required by your application.
 	
-	Better practice may be to solve the problem at its source using module **Shimming** (see Shimming below).
+	Better practice may be to solve the problem at its source using module [shimming](#shimming).
 	
 * **Option `port`**
 
 	By default `--watch` in the `app` mode will launch a BrowserSync server on port `55555`. You should override this port to some unique value so that your projects to no conflict with each other.
-
-* **Options by `process.env`**
-
-	More than one configuration may be passed to `angularity()`. This means `process.env` may be passed in entirity (See environment variables below).
-
-* **The `include()` and `otherwise()` methods**
-
-	The `include()` statement runs either of the defined `app`|`test`|`release` compilations where the `MODE` environment variable.
-	
-	Omission of `MODE` implies the `otherwise()` behavior, where both `app` and `test` compilations will run. You should customise this default behavior to your taste.
-	
-	The `test` mode is only meaningful if you have `*.spec.js` files in your project.
 
 ## .babelrc
 
