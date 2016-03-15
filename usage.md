@@ -20,7 +20,7 @@ Bower packages may be imported like node modules. Requiring the full module will
 
 A `vendor.js` file will be **generated** in your `/app` directory if you have any Bower dependencies. If it is present it will **not be overwritten** so you will need to update it if you add further dependencies.
 
-This file may be amended to fix any bad bower modules. Simply replace the statement the imports the whole package with individual import statements for its constituent files. Refer to this [example](/how-do-i#fix-a-bower-package-with-a-broken-main)
+This file may be amended to fix any bad bower modules. Simply replace the statement the imports the whole package with individual import statements for its constituent files. Refer to this [how-to guide](how-do-i#fix-a-bower-package-with-a-broken-main).
 
 ### pitfalls
 
