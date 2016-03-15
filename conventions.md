@@ -19,17 +19,17 @@ There may be a composition in the root of the `/app` directory **and/or** any nu
 For example, a root composition, plus compositions `foo` and `bar`:
 
 **`/app`**<br/>
-&nbsp;&nbsp;`index.html`<br/>
-&nbsp;&nbsp;`index.js`<br/>
-&nbsp;&nbsp;`[index.scss]`<br/>
-&nbsp;&nbsp;**`/foo`**<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`index.html`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`index.js`<br/>
 &nbsp;&nbsp;&nbsp;&nbsp;`[index.scss]`<br/>
-&nbsp;&nbsp;**`/bar`**<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`index.html`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`index.js`<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;`[index.scss]`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**`/foo`**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index.html`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index.js`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[index.scss]`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;**`/bar`**<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index.html`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`index.js`<br/>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;`[index.scss]`<br/>
 
 ### composition root pattern
 
