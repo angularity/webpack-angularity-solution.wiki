@@ -12,7 +12,7 @@ The `/app` directory is reserved for one or more compositions.
 
 ### file structure
 
-A composition is defined by an `index.html` file. It may additionally have any number of `.js` and/or `.scss` files. Thes files are the **entry point** for each application to be built.
+A composition is defined by an `index.html` file. It may additionally have any number of `.js` and/or `.scss` files. These files are the **entry point** for each application to be built.
 
 There may be a composition in the root of the `/app` directory **and/or** any number of compositions in subdirectories.
 

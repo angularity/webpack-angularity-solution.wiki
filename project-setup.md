@@ -104,7 +104,7 @@ const PORT    = 55555,
 
 module.exports = angularity({globals: GLOBALS, port: PORT}, process.env)
   .include(process.env.MODE) // app|test|release
-  .otherwise('app_test')	 // run app+test if MODE is unspecified
+  .otherwise('app,test')	 // run app+test if MODE is unspecified
   .resolve();
 ```
 

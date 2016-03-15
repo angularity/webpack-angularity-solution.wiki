@@ -89,7 +89,7 @@ For example, these are all legal calls:
 
 * `.include('app')` includes modes `app`.
 * `.include('app+test')` includes modes `app`, `test`.
-* `.include('app&test_release')` includes modes `app`, `test`, `release`.
+* `.include('app&test,release')` includes modes `app`, `test`, `release`.
 * `.include(['app', 'test'])` includes modes `app`, `test`.
 * `.include(['app+test', 'release'])` includes modes `app`, `test`, `release`.
 
@@ -111,7 +111,7 @@ Just the same as above, these are all legal calls:
 
 * `.otherwise('app')` defaults to modes `app`.
 * `.otherwise('app+test')` defaults to modes `app`, `test`.
-* `.otherwise('app&test_release')` defaults to modes `app`, `test`, `release`.
+* `.otherwise('app&test,release')` defaults to modes `app`, `test`, `release`.
 * `.otherwise(['app', 'test'])` defaults to modes `app`, `test`.
 * `.otherwise(['app+test', 'release'])` defaults to modes `app`, `test`, `release`.
 
@@ -121,7 +121,7 @@ Putting it all together we can run modes `app` and `test` where `process.env.MOD
 /* global process:true */
 ...
 .include(process.env.MODE)
-.otherwise('app+test')
+.otherwise('app,test')
 ```
 
 ### Exclude
