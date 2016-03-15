@@ -39,11 +39,9 @@ For more information refer to the `webpack-multi-configurator` documentation on 
 
 ### operations
 
-Operations are `append()`ed following the optional `generator()`.
+The `append()`ed operations follow the `generator()` and mutate the `configurator` per the [webpack-configurator API](https://www.npmjs.com/package/webpack-configurator).
 
-When there are multiple compositions generated in `app`, each one of them is applied to the operations seperately. For `app` and `release` the only additional operations are those defined in `common`.
-
-For `test` there is a single operation to which we add those defined in `common`.
+Multiple compositions cause the generates to return multiple configurator instances. Each configurator is applied to the operations separately. All `app`, `release`, and `test` additionally apply the operations defined in `common`.
 
 For more information refer to the `webpack-multi-configurator` documentation on [operations](https://www.npmjs.com/package/webpack-multi-configurator#operations).
 

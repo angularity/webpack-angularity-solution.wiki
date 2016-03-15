@@ -1,8 +1,8 @@
 ## Amending the definitions
 
-You do not need to edit this package to make amendments. You may call the `define()` method and adjust the above definitions at any time.
+You may call the `define()` method to adjust the [structure](structure) at any time. You do not need to edit this package.
 
-If you want to adjust the configuration for **all modes**, you would `append()` an operation to the **`common`** definition. This may be done at any time before `resolve()` is called.
+To adjust **all modes**, you would `append()` an operation to the **`common`** definition. This may be done at any time before `resolve()` is called.
 
 ```javascript
 module.exports = angularity(...)
