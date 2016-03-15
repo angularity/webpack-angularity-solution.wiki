@@ -22,11 +22,13 @@ A `vendor.js` file will be **generated** in your `/app` directory if you have an
 
 This file may be amended to fix any bad bower modules. Simply replace the statement the imports the whole package with individual import statements for its consituent files.
 
+### pitfalls
+
 If there is a node module of the same name available then it **should** be used in preference but some edge cases exist. Best practice should ensure you do **not** have a module installed with the same name as your intended npm module. If a given module is not working as expected, build unminified and establish exactly where the module is comming from.
 
 Inline loader statements (see [shimming](#shimming)) cannot be used when requiring the bower package wholesale. If the package requires globals (such as jQuery) then then need to be set in the `globals` option. Alternatively you can import the consituent files of the package one-by-one, in which case shimming will work.
 
-### Omitting Bower
+### omission
 
 You may ignore Bower completely, and simply use npm modules. However note that npm modules will be **transpiled** where Bower files are not.
 
