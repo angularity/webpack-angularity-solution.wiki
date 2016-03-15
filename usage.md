@@ -26,6 +26,12 @@ If there is a node module of the same name available then it **should** be used 
 
 Inline loader statements (see [shimming](#shimming)) cannot be used when requiring the bower package wholesale. If the package requires globals (such as jQuery) then then need to be set in the `globals` option. Alternatively you can import the consituent files of the package one-by-one, in which case shimming will work.
 
+### Omitting Bower
+
+You may ignore Bower completely, and simply use npm modules. However note that npm modules will be **transpiled** where Bower files are not.
+
+In this case your `vendor.js` file will be empty. It will still be included in the compilation so it is up to you whether you re-task it for other means.
+
 ## Shimming
 
 If a package does not export anything, or requires some global, then it may be [shimmed](https://github.com/webpack/docs/wiki/shimming-modules) on an as-used basis.
