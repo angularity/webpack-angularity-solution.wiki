@@ -34,12 +34,6 @@ You may ignore Bower completely, and simply use npm modules. However note that n
 
 In this case your `vendor.js` file will be empty. It will still be included in the compilation so it is up to you whether you re-task it for other means.
 
-## Shimming
-
-If a package does not export anything, or requires some global, then it may be [shimmed](https://github.com/webpack/docs/wiki/shimming-modules) on an as-used basis.
-
-Since the **Angular** package does not export anything it would normally require the `export-loader?angular` statement to be used. However this is already taken care of in the common configuration and you do not need to take further action.
-
 ## Unit Tests
 
 Running in `test` mode will cause `test.js` file to **generated** in the `/app` directory. It will be composed of Bower `devDependencies` along with all `*.spec.js` files found in your project.
@@ -47,3 +41,9 @@ Running in `test` mode will cause `test.js` file to **generated** in the `/app` 
 If it is present it will **not be overwritten** so you will need to manually add any new `*.spec.js` files that you create thereafter.
 
 A `/app-test` directory will be created with a built test project. **Karma** should be configured to load `vendor.js` and `test.js` files in that order. For more information refer to [karma-angularity-solution](https://www.npmjs.com/package/karma-angularity-solution).
+
+## Shimming
+
+If a package does not export anything, or requires some global, then it may be [shimmed](https://github.com/webpack/docs/wiki/shimming-modules) on an as-used basis.
+
+Since the **Angular** package does not export anything it would normally require the `export-loader?angular` statement to be used. However this is already taken care of in the common configuration and you do not need to take further action.
