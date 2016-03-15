@@ -18,20 +18,20 @@ There may be a composition in the root of the `/app` directory **and/or** any nu
 
 For example, a root composition, plus compositions `foo` and `bar`:
 
-```bash
-\app
-  index.html
-  index.js
-  [index.scss]
-  \foo
-    index.html
-    index.js
-    [index.scss]
-  \bar
-    index.html
-    index.js
-    [index.scss]
-```
+**`/app`**
+> `index.html`
+> `index.js`
+> `[index.scss]`
+> 
+> **`/foo`**
+>> `index.html`
+>> `index.js`
+>> `[index.scss]`
+>
+> **`/bar`**
+>> `index.html`
+>> `index.js`
+>> `[index.scss]`
 
 ### composition root pattern
 
