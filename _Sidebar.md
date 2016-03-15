@@ -6,11 +6,12 @@
  * [project setup](project-setup)
  * [usage](usage)
 
-* How it works
+* Reference
  * [configuration](configuration)
  * [options](options)
+ * [how do I...?](how-do-i)
+ * [troubleshooting](troubleshooting)
+ 
+* How it works
+ * [structure](structure)
  * [extensibility](extensibility)
-  
-* [how do I...?](how-do-i)
-
-* [troubleshooting](troubleshooting)
