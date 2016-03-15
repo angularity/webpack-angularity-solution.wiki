@@ -1,6 +1,6 @@
 ## compositions
 
-### How can I limit the build to a certain composition?
+### ...limit the build to a certain composition?
 
 The default value of the `names` option will cause all the compositions to be built, and only the root composition to be released. You need to give a [custom value](options#names).
 
