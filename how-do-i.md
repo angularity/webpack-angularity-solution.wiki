@@ -37,9 +37,12 @@ Append an operation to the `common` definition. This operation should use the me
 
 ### ...change a loader
 
-For example, to add [post-css](https://www.npmjs.com/package/postcss-loader) to css loader you would write a `webpack.config.js` file:
+For example, to add [post-css](https://www.npmjs.com/package/postcss-loader) to css loader (per their [usage example](https://www.npmjs.com/package/postcss-loader#usage)), you would write a `webpack.config.js` file:
 
 ```javascript
+var autoprefixer = require('autoprefixer');
+var precss       = require('precss');
+...
 module.exports = angularity(...)
   .define('common')
     .append(amendCssLoader)
@@ -64,11 +67,11 @@ function amendCssLoader(configurator, options) {
 
 ### ...add a plugin
 
-For example, to add [webpack-notifier](https://www.npmjs.com/package/webpack-notifier) plugin you would write a `webpack.config.js` file:
-
-In your `webpack.config.js` file:
+For example, to add [webpack-notifier](https://www.npmjs.com/package/webpack-notifier) plugin (per their [usage example](https://www.npmjs.com/package/webpack-notifier#title)), you would write a `webpack.config.js` file:
 
 ```javascript
+var WebpackNotifierPlugin = require('webpack-notifier');
+...
 module.exports = angularity(...)
   .define('common')
     .append(addPlugin)
@@ -78,6 +81,6 @@ module.exports = angularity(...)
   
 function addPlugin(configurator, options) {
   return configurator
-    .plugin('notifier', WebpackNotifierPlugin);
+    .plugin('notifier', WebpackNotifierPlugin, [{title: 'Webpack'}]);
 }
 ```
