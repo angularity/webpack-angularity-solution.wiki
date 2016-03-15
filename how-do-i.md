@@ -30,3 +30,54 @@ require('broken-package/dist/index.js');
 ```
 
 ## extensibility
+
+You should first be aware of the [structure](structure) and refer as needed to [extensibility](extensibilty#amending-the-definitions).
+
+Append an operation to the `common` definition. This operation should use the methods available on the `webpack-configurator` instance.
+
+### ...change a loader
+
+For example, to add [post-css](https://www.npmjs.com/package/postcss-loader) to css loader you would write a `webpack.config.js` file:
+
+```javascript
+module.exports = angularity(...)
+  .define('common')
+    .append(amendCssLoader)
+  .include(...)
+  .otherwise(...)
+  .resolve();
+  
+function amendCssLoader(configurator, options) {
+  return configurator
+    .removeLoader('css')
+    .loader('css', {
+      test  : /\.css$/i,
+      loader: ExtractTextPlugin.extract('css?minimize&sourceMap!postcss!resolve-url?sourceMap')
+    }).
+    .merge({
+      postcss: function () {
+        return [autoprefixer, precss];
+      }
+    });
+}
+```
+
+### ...add a plugin
+
+For example, to add [webpack-notifier](https://www.npmjs.com/package/webpack-notifier) plugin you would write a `webpack.config.js` file:
+
+In your `webpack.config.js` file:
+
+```javascript
+module.exports = angularity(...)
+  .define('common')
+    .append(addPlugin)
+  .include(...)
+  .otherwise(...)
+  .resolve();
+  
+function addPlugin(configurator, options) {
+  return configurator
+    .plugin('notifier', WebpackNotifierPlugin);
+}
+```
