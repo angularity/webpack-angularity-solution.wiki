@@ -14,7 +14,7 @@ Simply remove `test` from `otherwise()`.
 
 ### ...fix a Bower package with a broken `main`
 
-Refer to [bower usage](https://github.com/angularity/webpack-angularity-solution/wiki/usage#bower).
+Refer to [bower usage](usage#bower).
 
 Change your `vendor.js` file where the package is imported. Instead of importing the package wholesale, select specific files:
 
@@ -65,6 +65,10 @@ function amendCssLoader(configurator, options) {
 }
 ```
 
+Wrapping numerous changes in a hoised function adds clarity.
+
+However since you don't need access to the `options` so you could technically use the [short form]([bower usage](extensibility#operator-short-form), omitting the `amendCssLoader` function, but also losing some clarity.
+
 ### ...add a plugin
 
 For example, to add [webpack-notifier](https://www.npmjs.com/package/webpack-notifier) plugin (per their [usage example](https://www.npmjs.com/package/webpack-notifier#title)), you would write a `webpack.config.js` file:
@@ -83,4 +87,19 @@ function addPlugin(configurator, options) {
   return configurator
     .plugin('notifier', WebpackNotifierPlugin, [{title: 'Webpack'}]);
 }
+```
+
+In this case you have a single change that doesn't need access to the `options`.
+
+Consider using the [short form]([bower usage](extensibility#operator-short-form), which omits the `addPlugin` function:
+
+```javascript
+var WebpackNotifierPlugin = require('webpack-notifier');
+...
+module.exports = angularity(...)
+  .define('common')
+    .plugin('notifier', WebpackNotifierPlugin, [{title: 'Webpack'}])
+  .include(...)
+  .otherwise(...)
+  .resolve();
 ```

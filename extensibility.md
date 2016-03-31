@@ -38,6 +38,35 @@ For more details refer to the `webpack-multi-configurator` documentation on [def
 
 For specific examples refer to the [how do I ...?](how-do-i#extensibility) documentation.
 
+### Operator short form
+
+If you are performing simple mutations then you may use any of the `webpack-configurator` methods directly on the definition.
+
+For example, the **`common`** example above becomes:
+
+
+```javascript
+module.exports = angularity(...)
+  .define('common')
+    .merge(...)
+  ...
+  .resolve();
+```
+
+And the **`test`** example above becomes:
+
+```javascript
+module.exports = angularity(...)
+  .define('test')
+    .merge(...)
+  ...
+  .resolve();
+```
+
+The up side is that the `additional` function is generated and `append()`ed automatically.
+
+The down side is you do **not** have access to the final (merged) `options`.
+
 ## Customising the configurator
 
 By changing the factory function you can add custom methods to the `webpack-configurator` instance.
