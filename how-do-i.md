@@ -67,7 +67,7 @@ function amendCssLoader(configurator, options) {
 
 Wrapping numerous changes in a hoised function adds clarity.
 
-However since you don't need access to the `options` so you could technically use the [short form]([bower usage](extensibility#operator-short-form), omitting the `amendCssLoader` function, but also losing some clarity.
+However since you don't need access to the `options` so you could technically use the [short form](extensibility#operator-short-form), omitting the `amendCssLoader` function, but also losing some clarity.
 
 ### ...add a plugin
 
@@ -91,7 +91,7 @@ function addPlugin(configurator, options) {
 
 In this case you have a single change that doesn't need access to the `options`.
 
-Consider using the [short form]([bower usage](extensibility#operator-short-form), which omits the `addPlugin` function:
+Consider using the [short form](extensibility#operator-short-form), which omits the `addPlugin` function:
 
 ```javascript
 var WebpackNotifierPlugin = require('webpack-notifier');
