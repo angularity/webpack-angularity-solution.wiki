@@ -29,20 +29,16 @@ The injection tags have changed slightly. Your file should look like this.
   </head>
 
   <body>
-    <!-- inject:json -->
-    <!-- endinject -->
-
     <!-- inject:js -->
     <!-- endinject -->
   </body>
 </head>
 ```
 
-For existing compositions, the changes may be sumarised as:
+For existing compositions, the changes may be summarised as:
 
 * Remove `bower:css`
 * Remove `bower:js`
-* Add `inject:json` for bundle manifest (must come before `inject:js`)
 
 ## package.json
 
