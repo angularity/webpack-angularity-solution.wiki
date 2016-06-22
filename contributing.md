@@ -4,7 +4,7 @@ Primarily this project is a means of mantaining legacy [angularity](https://www.
 
 ### Bugfixes
 
-If you would like to contribute a **bugfix** then do either or both of:
+If you would like to contribute a **bugfix** then you may:
 
 * Raise an [issue](https://github.com/angularity/webpack-angularity-solution/issues). Ensure you have a simple open-source project project that illustrates your problem.
  
@@ -12,7 +12,7 @@ If you would like to contribute a **bugfix** then do either or both of:
 
 ### Substitutions
 
-If you would like to make **substitutions** - LESS vs SASS, for example - then you can either:
+If you would like to make **substitutions** - LESS vs SASS, for example - then you may:
  
 * use the [extensibility](extensibility) api and repeat the changes in all your projects
  
@@ -22,7 +22,9 @@ If you would like to make **substitutions** - LESS vs SASS, for example - then y
 
 ### Enhancements
 
-If you wish to make an **enhancement** that is consistent with the nature of the project - EsLint replacing jsHint, for example - then please raise an [issue](https://github.com/angularity/webpack-angularity-solution/issues) to discuss with the project maintainers.
+If you wish to make an **enhancement** that is consistent with the nature of the project - EsLint replacing jsHint, for example - then you map:
+
+* Raise an [issue](https://github.com/angularity/webpack-angularity-solution/issues) to discuss with the project maintainers.
 
 ## Testing
 
