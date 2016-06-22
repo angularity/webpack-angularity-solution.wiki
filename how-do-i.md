@@ -65,9 +65,44 @@ function amendCssLoader(configurator, options) {
 }
 ```
 
-Wrapping numerous changes in a hoised function adds clarity.
+Wrapping numerous changes in a hoisted function adds clarity.
 
 However since you don't need access to the `options` so you could technically use the [short form](extensibility#operator-short-form), omitting the `amendCssLoader` function, but also losing some clarity.
+
+Since `webpack-configurator` tries to merge definitions you should always **remove a loader that is being redefined** (see below). 
+
+### ...remove a loader
+
+For example, to remove the [jshint-loader](https://www.npmjs.com/package/jshint-loader) pre-loader:
+
+```javascript
+module.exports = angularity(...)
+  .define('common')
+    .append(removeLoader)
+  .include(...)
+  .otherwise(...)
+  .resolve();
+  
+function removeLoader(configurator, options) {
+  return configurator
+    .removePreLoader('linting');
+}
+```
+
+In this case you have a single change that doesn't need access to the `options`.
+
+Consider using the [short form](extensibility#operator-short-form), which omits the `removeLoader` function:
+
+```javascript
+var WebpackNotifierPlugin = require('webpack-notifier');
+...
+module.exports = angularity(...)
+  .define('app')
+    .removePreLoader('linting')
+  .include(...)
+  .otherwise(...)
+  .resolve();
+```
 
 ### ...add a plugin
 
@@ -99,6 +134,41 @@ var WebpackNotifierPlugin = require('webpack-notifier');
 module.exports = angularity(...)
   .define('common')
     .plugin('notifier', WebpackNotifierPlugin, [{title: 'Webpack'}])
+  .include(...)
+  .otherwise(...)
+  .resolve();
+```
+
+Since `webpack-configurator` tries to merge definitions you should always **remove a plugin that is being redefined** (see below). 
+
+### ...remove a plugin
+
+For example, to remove the [browser-sync](https://www.npmjs.com/package/browser-sync-webpack-plugin) plugin:
+
+```javascript
+module.exports = angularity(...)
+  .define('app')
+    .append(removePlugin)
+  .include(...)
+  .otherwise(...)
+  .resolve();
+  
+function removePlugin(configurator, options) {
+  return configurator
+    .removePlugin('browser-sync');
+}
+```
+
+In this case you have a single change that doesn't need access to the `options`.
+
+Consider using the [short form](extensibility#operator-short-form), which omits the `removePlugin` function:
+
+```javascript
+var WebpackNotifierPlugin = require('webpack-notifier');
+...
+module.exports = angularity(...)
+  .define('app')
+    .removePlugin('browser-sync')
   .include(...)
   .otherwise(...)
   .resolve();

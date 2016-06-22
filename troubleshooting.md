@@ -1,5 +1,12 @@
 ## App
 
+### Why are breakpoints not hit
+
+Inspection of source-maps is only practicable for simple projects and in this context they appear to be flawless.
+
+However, there are cases where breakpoints are sometimes not hit, particularly with IDEs such as Webstorm.
+
+If in doubt debug using the `UNMINIFIED=true` option.
 
 ## Release
 

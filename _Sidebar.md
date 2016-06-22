@@ -15,3 +15,4 @@
 * How it works
  * [structure](structure)
  * [extensibility](extensibility)
+ * [contributing](contributing)
