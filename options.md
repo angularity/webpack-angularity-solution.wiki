@@ -103,7 +103,7 @@ For example, to **suppress warnings** during the build:
 ```json
 {
   "scripts": {
-    "silent": "cross-env STATS__WARNINGS=false webpack -d --progress"
+    "silent": "cross-env STATS__WARNINGS=false webpack --progress"
   }
 }
 ```

@@ -49,11 +49,11 @@ We suggest the following scripts for most projects.
 ```json
 {
   "scripts": {
-    "build": "webpack -d --progress",
-    "build-unminified": "cross-env UNMINIFIED=true webpack -d --progress",
-    "watch": "webpack -d --watch",
-    "watch-unminified": "cross-env UNMINIFIED=true webpack -d --watch",
-    "release": "cross-env MODE=release webpack -d --progress"
+    "build": "webpack --progress",
+    "build-unminified": "cross-env UNMINIFIED=true webpack --progress",
+    "watch": "webpack --watch",
+    "watch-unminified": "cross-env UNMINIFIED=true webpack --watch",
+    "release": "cross-env MODE=release webpack --progress"
   }
 }
 ```
