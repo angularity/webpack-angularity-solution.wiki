@@ -4,7 +4,7 @@ Primarily this project is a means of mantaining legacy [angularity](https://www.
 
 ### Bugfixes
 
-If you would like to contribute a **bugfix**.
+If you would like to report a bug or contribute a fix.
  
 You may:
 
